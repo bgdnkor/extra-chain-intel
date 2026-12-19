@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgdnkor/extra-chain-intel",
+  "title": "Extra Chain Intel \u2014 $0.004 x402 KYT, Token Risk, DeFi Yields & SEC EDGAR",
+  "description": "$0.004 USDC x402 live Token Risk/KYT, Wallet KYT, DeFi yields, Base health & SEC EDGAR.",
+  "version": "1.1.0",
+  "websiteUrl": "https://extra-chain-intel.extra-toolforge-4fba.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://extra-chain-intel.extra-toolforge-4fba.workers.dev/mcp"
+    }
+  ]
+}
